@@ -1,22 +1,24 @@
 # Downfall
 
-У Downfall ви керуєте героєм під час падіння у прірву. Атакуйте ривком униз і відскакуйте вгору, щоб обрати місце наступного удару. Для перемоги потрібно здолати трьох босів на глибині 500, 1000 і 1500 метрів.
+In Downfall you control a hero falling into an abyss. Dash down to attack and bounce back up to pick the spot for the next strike. To win, defeat three bosses at depths of 500, 1000 and 1500 meters.
 
-![Головне меню Downfall](assets/demo.gif)
+![Downfall main menu](assets/demo.gif)
 
-## Можливості
+## Features
 
-- Три біоми з різними ворогами й пастками. У храмі є руничні промені, у грибних печерах отруйні хмари, у вугільній безодні вибухові міни.
-- 18 мутацій, які змінюють бій. Можна заморожувати ворогів, запускати ланцюгові блискавки, отримати щит або додатковий заряд ривка.
-- Боси з двома фазами. Дзвонар атакує звуковими стовпами, Спорова Матір викликає прислужників, Серце Кузні перекриває шлях вогняними заслонами.
-- Піксельне оформлення та сім музичних тем для меню, біомів і босів.
-- Керування клавіатурою та екранні кнопки для сенсорних пристроїв.
+- Three biomes with their own enemies and traps: rune beams in the temple, poison clouds in the mushroom caves, explosive mines in the coal abyss.
+- 18 mutations that change combat: freeze enemies, chain lightning, a shield or an extra dash charge.
+- Two-phase bosses. The Bellringer attacks with sound pillars, the Spore Mother summons minions, the Forge Heart blocks the way with walls of fire.
+- Pixel art and seven music themes for the menu, biomes and bosses.
+- Keyboard controls and on-screen buttons for touch devices.
 
-## Запуск
+The game text is in Ukrainian. Labels below are given in English with the original in parentheses.
 
-Завантажте [архів із грою](https://github.com/mEzye/downfall/archive/refs/heads/main.zip), розпакуйте його й відкрийте `index.html` у Chrome, Edge або Firefox. Гра працює офлайн.
+## Running
 
-Для запуску через локальний сервер на Windows:
+Download the [game archive](https://github.com/mEzye/downfall/archive/refs/heads/main.zip), extract it and open `index.html` in Chrome, Edge or Firefox. The game works offline.
+
+To run it through a local server on Windows:
 
 ```powershell
 git clone https://github.com/mEzye/downfall.git
@@ -24,59 +26,59 @@ cd downfall
 powershell -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
 ```
 
-Відкрийте [localhost:4173](http://localhost:4173). Щоб зупинити сервер, натисніть Ctrl+C у його вікні.
+Open [localhost:4173](http://localhost:4173). Press Ctrl+C in the server window to stop it.
 
-Якщо браузер блокує автоматичний звук, натисніть на меню або кнопку звуку. Гра запам'ятовує вимкнення звуку та найкращу глибину в цьому браузері.
+If the browser blocks autoplay audio, click the menu or the sound button. The game remembers the mute setting and the best depth in this browser.
 
-## Вибір рівня
+## Level select
 
-У головному меню можна вибрати рівень перед початком забігу. Спочатку доступний лише Затонулий храм. Перемога над Дзвонарем відкриває Грибне серце, а перемога над Споровою Матір'ю відкриває Вугільну безодню. Доступ до рівнів зберігається в цьому браузері.
+The main menu lets you pick a level before a run. Only the Sunken Temple is available at first. Defeating the Bellringer unlocks the Mushroom Heart, and defeating the Spore Mother unlocks the Coal Abyss. Unlocked levels are saved in this browser.
 
-Вибраний рівень починається зі свого рубежу, зі звичайним запасом здоров'я й зарядів. Мутації з попереднього забігу не переносяться. Повторний старт повертає на рівень, з якого почався поточний забіг.
+A selected level starts at its own threshold with normal health and charges. Mutations from the previous run are not carried over. Restarting returns you to the level the current run started on.
 
-Для перевірки всіх рівнів є кнопка "Розблокувати всі рівні" справа внизу меню. Вона дозволяє обійти обмеження доступу й не зараховує рівні як пройдені.
+For testing, the "Unlock all levels" (Розблокувати всі рівні) button in the bottom right of the menu bypasses the locks without marking levels as completed.
 
-## Керування
+## Controls
 
-| Клавіші | Дія |
+| Keys | Action |
 | --- | --- |
-| A / D або стрілки ліворуч і праворуч | Рух у повітрі |
-| Space, S або стрілка вниз | Ривок униз |
-| Shift, утримувати | Уповільнення часу |
-| 1 / 2 / 3 | Вибір мутації |
-| Esc або P | Пауза |
-| M | Увімкнення та вимкнення звуку |
+| A / D or Left / Right arrows | Steer in the air |
+| Space, S or Down arrow | Dash down |
+| Shift, hold | Slow down time |
+| 1 / 2 / 3 | Pick a mutation |
+| Esc or P | Pause |
+| M | Toggle sound |
 
-На сенсорному пристрої використовуйте кнопки внизу екрана. Якщо перейти до іншого вікна, гра стане на паузу. Перед продовженням є короткий відлік.
+On touch devices, use the buttons at the bottom of the screen. Switching to another window pauses the game, and a short countdown runs before it resumes.
 
-## Як грати
+## How to play
 
-Ривок пробиває ворогів, снаряди та крихкі платформи. Убивство ривком повертає заряд і підкидає героя вгору. Шипи, активні промені та вогняні заслони залишаються небезпечними під час ривка.
+The dash breaks through enemies, projectiles and fragile platforms. A dash kill restores a charge and bounces the hero up. Spikes, active beams and fire walls still hurt during a dash.
 
-Гриби, призми, кільця та кам'яні платформи підкидають угору при приземленні. Керуйте героєм у повітрі, щоб продовжити падіння в іншому місці. Об'єкт витримує три відскоки. Лише перший контакт повертає заряд.
+Mushrooms, prisms, rings and stone platforms bounce the hero up on landing. Steer in the air to continue falling somewhere else. Each object survives three bounces, and only the first contact restores a charge.
 
-Щоб поповнити фокус, пролетіть біля краю світлого обідка ворога без зіткнення та без ривка. Успішне ухилення дає 20 фокусу. Утримуйте Shift, щоб витратити його на уповільнення часу.
+To refill focus, fly past the edge of an enemy's bright rim without touching it and without dashing. A successful dodge gives 20 focus. Hold Shift to spend it on slowing down time.
 
-Кожні 250 метрів можна вибрати одну з трьох випадкових мутацій. Їхні ефекти поєднуються. Вибір мутації дає заряд і трохи фокусу, але не лікує автоматично. Глибина збільшується лише тоді, коли герой опускається нижче попередньої найглибшої точки.
+Every 250 meters you pick one of three random mutations. Their effects stack. Picking a mutation gives a charge and some focus, but does not heal. Depth only increases when the hero drops below the previous deepest point.
 
-У бою з босом атакуйте світле ядро ривком. Після влучання герой відскакує вгору. Перші дві перемоги відновлюють одне серце й відкривають наступний біом. Поразка завершує забіг, після неї можна почати новий.
+In a boss fight, dash into the bright core. After a hit the hero bounces up. The first two victories restore one heart and unlock the next biome. A defeat ends the run, and a new one can be started right away.
 
-## Для розробників
+## Development
 
-Гра написана на JavaScript і використовує Canvas 2D та Web Audio. Для запуску з коду не потрібні збірка чи встановлення пакетів.
+The game is written in JavaScript using Canvas 2D and Web Audio. Running from source needs no build step or packages.
 
-- `bootstrap.js` запускає підсистеми в порядку, заданому в `runtime-registry.js`. `game.js` веде цикл кадрів, а `runtime.js` створює стан гри.
-- `simulation.js` відповідає за рух, зіткнення, босів і мутації.
-- `renderer.js` малює гру в Canvas, включно з переходами між меню та забігом.
-- `audio.js` синтезує музику та звукові ефекти. `ui.js` обробляє меню, керування й локальне збереження.
-- `content.js` містить босів, музичні теми та числа балансу в об'єкті `balance`.
-- `index.html` і `style.css` задають меню та ігрові індикатори.
-- `start.ps1` запускає локальний сервер для Windows.
+- `bootstrap.js` starts the subsystems in the order defined in `runtime-registry.js`. `game.js` runs the frame loop, `runtime.js` creates the game state.
+- `simulation.js` handles movement, collisions, bosses and mutations.
+- `renderer.js` draws the game to the canvas, including transitions between the menu and a run.
+- `audio.js` synthesizes music and sound effects. `ui.js` handles menus, input and local saves.
+- `content.js` holds bosses, music themes and balance numbers in the `balance` object.
+- `index.html` and `style.css` define the menu and the HUD.
+- `start.ps1` starts the local server on Windows.
 
-F3 показує частоту кадрів, час роботи JavaScript і малювання та кількість об'єктів у сцені.
+F3 shows the frame rate, JavaScript and rendering time, and the number of objects in the scene.
 
-## Авторство та шрифт
+## Credits and font
 
-Спрайти, текстури, ефекти й звук створюються кодом гри. У проєкті немає завантажених спрайтів чи аудіозаписів з інших ігор.
+Sprites, textures, effects and sound are generated by the game code. The project contains no sprites or audio taken from other games.
 
-[Pixelify Sans](https://github.com/eifetx/Pixelify-Sans) поширюється за SIL Open Font License 1.1. Текст ліцензії є в [assets/OFL.txt](assets/OFL.txt).
+[Pixelify Sans](https://github.com/eifetx/Pixelify-Sans) is distributed under the SIL Open Font License 1.1. The license text is in [assets/OFL.txt](assets/OFL.txt).
